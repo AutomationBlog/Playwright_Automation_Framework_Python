@@ -1,0 +1,8 @@
+playwright
+pytest
+pytest-playwright
+behave
+pytest-html
+openpyxl
+requests
+allure-pytest

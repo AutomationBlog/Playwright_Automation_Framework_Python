@@ -1,0 +1,6 @@
+{
+  "base_url": "https://www.amazon.co.in",
+  "timeout": 15000,
+  "browser": "chromium",
+  "headless": false
+}
